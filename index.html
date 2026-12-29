@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NuvolArte · Brandbooks</title>
+<meta property="og:title" content="NuvolArte · Brandbooks">
+<meta property="og:description" content="Blue Signal · The Open Frame · Gallery Portal">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rtem88.github.io/nuvolarte-brandbooks/share.jpg">
+<meta property="og:image:alt" content="NuvolArte — three visual identities">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="media/intro/font.css">
+<link rel="stylesheet" href="media/style.css?v=22">
+<link rel="stylesheet" href="media/motion.css?v=22">
+<link rel="icon" type="image/svg+xml" href="media/intro/favicon.svg">
+<link rel="stylesheet" href="media/intro.css?v=22">
+<script>
+(() => {
+  const trip = performance.getEntriesByType('navigation')[0]?.type;
+  let returning = trip === 'back_forward' || /\/(?:0[123]\/(?:instagram\/)?(?:index\.html)?|mockups\.html|transcripts\.html)(?:[?#].*)?$/.test(document.referrer);
+  try {
+    if (location.protocol === 'file:' && Date.now() < Number(sessionStorage.getItem('na-return'))) returning = true;
+    sessionStorage.removeItem('na-return');
+  } catch {}
+  if ((!returning || trip === 'reload') && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('intro-on');
+    window.introFallback = setTimeout(() => document.documentElement.classList.remove('intro-on'), 5200);
+  }
+})();
+</script>
+<!--brandhero--><link rel="stylesheet" href="media/hero.css?v=8"><script>try{if(localStorage.getItem("nuvol-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script><!--/brandhero-->
+</head>
+<body class="index">
+<div class="intro" id="intro">
+  <div class="intro__field" aria-hidden="true"></div>
+  <button class="intro__skip" type="button" aria-label="Пропустити заставку" data-label-uk="Пропустити заставку" data-label-de="Skip intro"></button>
+</div>
+<!--brandhero--><section class="fh" data-v="8" tabindex="-1" aria-label="Три варіанти айдентики" data-label-uk="Три варіанти айдентики" data-label-de="Three identity options">
+  <div class="fh__flat"><a href="01/index.html?lang=uk" data-local data-id="01" data-name="Blue Signal" data-meta-uk="56 сторінок, 12 мокапів" data-meta-de="56 pages, 12 mockups" aria-label="Blue Signal"><img alt="" src="01/brand-film.jpg?v=8"><video muted loop playsinline preload="none"></video></a><a href="02/index.html?lang=uk" data-local data-id="02" data-name="The Open Frame" data-meta-uk="49 сторінок, 12 мокапів" data-meta-de="49 pages, 12 mockups" aria-label="The Open Frame"><img alt="" src="02/brand-film.jpg?v=8"><video muted loop playsinline preload="none"></video></a><a href="03/index.html?lang=uk" data-local data-id="03" data-name="Gallery Portal" data-meta-uk="49 сторінок, 12 мокапів" data-meta-de="49 pages, 12 mockups" aria-label="Gallery Portal"><img alt="" src="03/brand-film.jpg?v=8"><video muted loop playsinline preload="none"></video></a></div>
+  <canvas aria-hidden="true"></canvas>
+  <div class="fh__frame" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+  <div class="fh__nav">
+    <div class="fh__logo" aria-hidden="true"><img alt="" src="01/symbol.svg" class=white><img alt="" src="02/reverse.svg"><img alt="" src="03/reverse.svg"></div>
+    <div class="fh__count" aria-live="polite"><i></i></div>
+    <div class="fh__tools"><button type="button" class="fh__theme" aria-label="Темна тема" data-label-uk="Темна тема" data-label-de="Dark theme"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6V4.4M12 19.6V21.4M2.6 12H4.4M19.6 12H21.4M5.35 5.35L6.6 6.6M17.4 17.4L18.65 18.65M5.35 18.65L6.6 17.4M17.4 6.6L18.65 5.35"/></svg></button><button type="button" class="fh__burger" aria-expanded="false" aria-label="Меню" data-label-uk="Меню" data-label-de="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9H20.5"/><path d="M3.5 15.5H20.5"/></svg></button></div>
+  </div>
+  <div class="fh__menu" inert><div><button type="button" data-go="brandbooks"><span data-uk="Брендбуки" data-de="Brandbooks">Брендбуки</span></button><button type="button" data-go="mockups"><span data-uk="Мокапи" data-de="Mockups">Мокапи</span></button><button type="button" data-go="films"><span data-uk="Відео" data-de="Films">Відео</span></button><button type="button" data-go="instagram"><span data-uk="Instagram" data-de="Instagram">Instagram</span></button><button type="button" data-go="youtube"><span data-uk="YouTube" data-de="YouTube">YouTube</span></button></div><div><button type="button" data-lang="uk" lang="uk">Українська</button><button type="button" data-lang="de" lang="en">English</button><button type="button" data-replay><span data-uk="Повторити заставку" data-de="Replay intro">Повторити заставку</span></button></div></div>
+  <div class="fh__foot">
+    <div class="fh__ticks" role="group" aria-label="Варіанти" data-label-uk="Варіанти" data-label-de="Options"><button type="button" aria-label="Blue Signal"><i></i><i></i><i></i><i></i><i></i></button><button type="button" aria-label="The Open Frame"><i></i><i></i><i></i><i></i><i></i></button><button type="button" aria-label="Gallery Portal"><i></i><i></i><i></i><i></i><i></i></button></div>
+    <h2 aria-live="polite"><span data-id="01">Blue Signal</span><span data-id="02">The Open Frame</span><span data-id="03">Gallery Portal</span></h2>
+    <div class="fh__meta"><span></span><a class="fh__open" href="01/index.html?lang=uk"><span data-uk="Відкрити брендбук" data-de="Open brandbook">Відкрити брендбук</span></a><button type="button" class="fh__sound"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8.37V7.41C15 4.43 12.93 3.29 10.41 4.87L7.49 6.7C7.17 6.89 6.8 7 6.43 7H5C3 7 2 8 2 10V14C2 16 3 17 5 17H7"/><path d="M10.41 19.13C12.93 20.71 15 19.56 15 16.59V12.95"/><path d="M18.81 9.42C19.71 11.57 19.44 14.08 18 16"/><path d="M21.15 7.8C22.62 11.29 22.18 15.37 19.83 18.5"/><path d="M22 2L2 22"/></svg><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10V14C2 16 3 17 5 17H6.43C6.8 17 7.17 17.11 7.49 17.3L10.41 19.13C12.93 20.71 15 19.56 15 16.59V7.41C15 4.43 12.93 3.29 10.41 4.87L7.49 6.7C7.17 6.89 6.8 7 6.43 7H5C3 7 2 8 2 10Z"/><path d="M18 8C19.78 10.37 19.78 13.63 18 16"/><path d="M19.83 5.5C22.72 9.35 22.72 14.65 19.83 18.5"/></svg><span></span></button></div>
+  </div>
+  <p class="fh__load" aria-hidden="true">0</p>
+</section><!--/brandhero-->
+<header class="hdr">
+  <div class="hdr__in">
+    <a class="project-name glass" href="#brandbooks">NuvolArte</a>
+    <div class="nav glass" role="group" aria-label="Розділи" data-label-uk="Розділи" data-label-de="Sections"><button type="button" data-mode="brandbooks" aria-pressed="true"><span data-uk="Брендбуки" data-de="Brandbooks">Брендбуки</span></button><button type="button" data-mode="mockups" aria-pressed="false"><span data-uk="Мокапи" data-de="Mockups">Мокапи</span></button><button type="button" data-mode="films" aria-pressed="false"><span data-uk="Відео" data-de="Films">Відео</span></button><button type="button" data-mode="instagram" aria-pressed="false"><span data-uk="Instagram" data-de="Instagram">Instagram</span></button><button type="button" data-mode="youtube" aria-pressed="false"><span data-uk="YouTube" data-de="YouTube">YouTube</span></button></div>
+    <div class="language glass" role="group" aria-label="Мова / Language">
+  <button type="button" data-lang="uk" lang="uk" aria-pressed="true">Українська</button>
+  <button type="button" data-lang="de" lang="en" aria-pressed="false">Original</button>
+</div>
+  </div>
+</header>
+<main>
+<div class="heading">
+  <h1 tabindex="-1">Брендбуки</h1>
+  <button type="button" class="replay"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Повторити заставку" data-de="Replay intro">Повторити заставку</span></button>
+</div>
+<div class="editions">
+<div data-id="01">
+  <a href="01/index.html?lang=uk" data-local class="cover">
+    <figure><img src="01/book-cover.jpg?v=22" alt=""><video muted loop playsinline preload="none" src="01/logo.mp4?v=22"></video></figure>
+    <h2><span>01</span> Blue Signal <i><svg aria-hidden="true" class="linear diagonal" data-figma="3:1359" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.4299 5.92993L20.4999 11.9999L14.4299 18.0699" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M3.5 12H20.33" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg></i></h2>
+  </a>
+  <div class="links">
+    <a data-local href="01/index.html?lang=uk#s2"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Відео · DE" data-de="Film · DE">Відео · DE</span></a>
+    <a data-local href="transcripts.html?lang=uk#01"><span data-uk="Текст озвучки" data-de="Transcript">Текст озвучки</span></a>
+    <a class="pdf" data-pdf="https://github.com/Rtem88/nuvolarte-brandbooks/releases/download/presentation-v1/NuvolArte-01" href="https://github.com/Rtem88/nuvolarte-brandbooks/releases/download/presentation-v1/NuvolArte-01-UA.pdf">PDF <svg aria-hidden="true" class="linear" data-figma="3:6848" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 11V17L11 15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9 17L7 15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg></a>
+    <a data-local data-to="mockups" href="mockups.html?lang=uk#01"><span data-uk="Мокапи" data-de="Mockups">Мокапи</span></a>
+    <a data-local href="01/index.html?lang=uk#s42"><span data-uk="Соцмережі" data-de="Social media">Соцмережі</span></a>
+    <a data-local data-to="instagram" href="01/instagram/index.html?lang=uk"><svg aria-hidden="true" class="linear" data-figma="3:5995" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M15.5 12C15.5 13.933 13.933 15.5 12 15.5C10.067 15.5 8.5 13.933 8.5 12C8.5 10.067 10.067 8.5 12 8.5C13.933 8.5 15.5 10.067 15.5 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M17.6361 7H17.6477" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg> Instagram</a>
+    <a data-to="films" data-local href="01/tour.html?lang=uk"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Відеотур" data-de="Video tour">Відеотур</span></a>
+    <a data-local href="01/index.html?lang=uk#s37"><span data-uk="Платформа" data-de="Platform">Платформа</span></a>
+    <a data-to="youtube" data-local href="01/index.html?lang=uk#s47">YouTube</a>
+  </div>
+</div><div data-id="02">
+  <a href="02/index.html?lang=uk" data-local class="cover">
+    <figure><img src="02/book-cover.jpg?v=22" alt=""><video muted loop playsinline preload="none" src="02/logo.mp4?v=22"></video></figure>
+    <h2><span>02</span> The Open Frame <i><svg aria-hidden="true" class="linear diagonal" data-figma="3:1359" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.4299 5.92993L20.4999 11.9999L14.4299 18.0699" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M3.5 12H20.33" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg></i></h2>
+  </a>
+  <div class="links">
+    <a data-local href="02/index.html?lang=uk#s2"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Відео · DE" data-de="Film · DE">Відео · DE</span></a>
+    <a data-local href="transcripts.html?lang=uk#02"><span data-uk="Текст озвучки" data-de="Transcript">Текст озвучки</span></a>
+    <a class="pdf" data-pdf="https://github.com/Rtem88/nuvolarte-brandbooks/releases/download/presentation-v1/NuvolArte-02" href="https://github.com/Rtem88/nuvolarte-brandbooks/releases/download/presentation-v1/NuvolArte-02-UA.pdf">PDF <svg aria-hidden="true" class="linear" data-figma="3:6848" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 11V17L11 15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9 17L7 15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg></a>
+    <a data-local data-to="mockups" href="mockups.html?lang=uk#02"><span data-uk="Мокапи" data-de="Mockups">Мокапи</span></a>
+    <a data-local href="02/index.html?lang=uk#s38"><span data-uk="Соцмережі" data-de="Social media">Соцмережі</span></a>
+    <a data-local data-to="instagram" href="02/instagram/index.html?lang=uk"><svg aria-hidden="true" class="linear" data-figma="3:5995" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M15.5 12C15.5 13.933 13.933 15.5 12 15.5C10.067 15.5 8.5 13.933 8.5 12C8.5 10.067 10.067 8.5 12 8.5C13.933 8.5 15.5 10.067 15.5 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M17.6361 7H17.6477" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg> Instagram</a>
+    <a data-to="films" data-local href="02/tour.html?lang=uk"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Відеотур" data-de="Video tour">Відеотур</span></a>
+    <a data-local href="02/index.html?lang=uk#s33"><span data-uk="Платформа" data-de="Platform">Платформа</span></a>
+    <a data-to="youtube" data-local href="02/index.html?lang=uk#s43">YouTube</a>
+  </div>
+</div><div data-id="03">
+  <a href="03/index.html?lang=uk" data-local class="cover">
+    <figure><img src="03/book-cover.jpg?v=22" alt=""><video muted loop playsinline preload="none" src="03/logo.mp4?v=22"></video></figure>
+    <h2><span>03</span> Gallery Portal <i><svg aria-hidden="true" class="linear diagonal" data-figma="3:1359" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.4299 5.92993L20.4999 11.9999L14.4299 18.0699" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M3.5 12H20.33" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg></i></h2>
+  </a>
+  <div class="links">
+    <a data-local href="03/index.html?lang=uk#s2"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Відео · DE" data-de="Film · DE">Відео · DE</span></a>
+    <a data-local href="transcripts.html?lang=uk#03"><span data-uk="Текст озвучки" data-de="Transcript">Текст озвучки</span></a>
+    <a class="pdf" data-pdf="https://github.com/Rtem88/nuvolarte-brandbooks/releases/download/presentation-v1/NuvolArte-03" href="https://github.com/Rtem88/nuvolarte-brandbooks/releases/download/presentation-v1/NuvolArte-03-UA.pdf">PDF <svg aria-hidden="true" class="linear" data-figma="3:6848" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 11V17L11 15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M9 17L7 15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg></a>
+    <a data-local data-to="mockups" href="mockups.html?lang=uk#03"><span data-uk="Мокапи" data-de="Mockups">Мокапи</span></a>
+    <a data-local href="03/index.html?lang=uk#s38"><span data-uk="Соцмережі" data-de="Social media">Соцмережі</span></a>
+    <a data-local data-to="instagram" href="03/instagram/index.html?lang=uk"><svg aria-hidden="true" class="linear" data-figma="3:5995" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M15.5 12C15.5 13.933 13.933 15.5 12 15.5C10.067 15.5 8.5 13.933 8.5 12C8.5 10.067 10.067 8.5 12 8.5C13.933 8.5 15.5 10.067 15.5 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M17.6361 7H17.6477" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg> Instagram</a>
+    <a data-to="films" data-local href="03/tour.html?lang=uk"><svg aria-hidden="true" class="linear" data-figma="3:8696" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.97 12C21.97 17.5228 17.4928 22 11.97 22C6.44712 22 1.96997 17.5228 1.96997 12C1.96997 6.47715 6.44712 2 11.97 2C17.4928 2 21.97 6.47715 21.97 12Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.73999 12.2301V10.5601C8.73999 8.48012 10.21 7.63012 12.01 8.67012L13.46 9.51012L14.91 10.3501C16.71 11.3901 16.71 13.0901 14.91 14.1301L13.46 14.9701L12.01 15.8101C10.21 16.8501 8.73999 16.0001 8.73999 13.9201V12.2301Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg><span data-uk="Відеотур" data-de="Video tour">Відеотур</span></a>
+    <a data-local href="03/index.html?lang=uk#s33"><span data-uk="Платформа" data-de="Platform">Платформа</span></a>
+    <a data-to="youtube" data-local href="03/index.html?lang=uk#s43">YouTube</a>
+  </div>
+</div>
+</div>
+</main>
+<script src="media/edition.js?v=22"></script>
+<script src="media/intro/works.js?v=22"></script>
+<script src="media/intro.js?v=22"></script>
+<script src="media/motion.js?v=22"></script>
+<!--brandhero--><script src="media/hero.js?v=8"></script><!--/brandhero-->
+</body>
+</html>
