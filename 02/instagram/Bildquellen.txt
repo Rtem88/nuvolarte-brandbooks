@@ -1,0 +1,59 @@
+NuvolArte   /   The Open Frame
+Instagram   /   Bildnachweise   ·   Джерела зображень
+
+Gemälde   /   Картини
+National Gallery of Art, Washington · Open Access · https://www.nga.gov/open-access-images
+Fotos   /   Фотографії
+Pexels · Die Personen auf den Fotos illustrieren die Beiträge.
+Фотографії людей ілюструють теми дописів. Імена авторів стосуються картин.
+
+Abbildungen zum Teil in Ausschnitten. Die Profilzahlen gehören zum Entwurf.
+Частину картин показано у фрагментах. Показники профілю наведено для прикладу.
+
+01
+Claude Monet · Cliffs at Pourville · 1882
+https://www.nga.gov/artworks/66425
+https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!1600,1600/0/default.jpg
+
+02
+Pexels · https://www.pexels.com/photo/portrait-of-a-pretty-brunette-sitting-with-a-paintbrush-in-hand-20682278/
+
+03
+Pexels · https://www.pexels.com/photo/woman-painting-on-a-canvas-8036853/
+
+04
+Vincent van Gogh · Girl in White · 1890
+https://www.nga.gov/artworks/46505
+https://api.nga.gov/iiif/6d6753b3-c1ef-494c-9dc3-244e8982c867/full/!1600,1600/0/default.jpg
+
+05
+Edouard Manet · Flowers in a Crystal Vase · c. 1882
+https://www.nga.gov/artworks/52181
+https://api.nga.gov/iiif/8863a7bc-4cc4-4bc1-a5ee-0ac7b92dad76/full/!1600,1600/0/default.jpg
+Auguste Renoir · The Blue River · c. 1890/1900
+https://www.nga.gov/artworks/52219
+https://api.nga.gov/iiif/6d47c316-c131-460f-9b1e-77f501bf0633/full/!1600,1600/0/default.jpg
+Vincent van Gogh · Flower Beds in Holland · c. 1883
+https://www.nga.gov/artworks/61371
+https://api.nga.gov/iiif/de9ed4a3-3aed-4e56-b4c0-8c64a6ca4cc5/full/!1600,1600/0/default.jpg
+
+06
+Berthe Morisot · The Artist's Sister at a Window · 1869
+https://www.nga.gov/artworks/52191
+https://api.nga.gov/iiif/26c52279-c2f8-409c-b7b4-467a38de2453/full/!1600,1600/0/default.jpg
+
+07
+Edgar Degas · Four Dancers · c. 1899
+https://www.nga.gov/artworks/46597
+https://api.nga.gov/iiif/8677586b-668f-42c9-b76c-f4ab7bdac80d/full/!1600,1600/0/default.jpg
+
+08
+Georges Seurat · Seascape at Port-en-Bessin, Normandy · 1888
+https://www.nga.gov/artworks/53139
+https://api.nga.gov/iiif/f395c5e5-6711-487e-8c1b-747c698d1ef9/full/!1600,1600/0/default.jpg
+
+Profil   /   Профіль
+Pexels · https://www.pexels.com/photo/man-painting-in-workshop-with-traditional-asian-technique-8844029/
+Vincent van Gogh · The Olive Orchard · 1889
+https://www.nga.gov/artworks/46627
+https://api.nga.gov/iiif/f07617e8-43ad-4954-8223-4b40dce37061/full/!1600,1600/0/default.jpg
