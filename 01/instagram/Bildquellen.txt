@@ -1,0 +1,57 @@
+NuvolArte   /   Blue Signal
+Instagram   /   Bildnachweise   ·   Джерела зображень
+
+Gemälde   /   Картини
+National Gallery of Art, Washington · Open Access · https://www.nga.gov/open-access-images
+Fotos   /   Фотографії
+Pexels · Die Personen auf den Fotos illustrieren die Beiträge.
+Фотографії людей ілюструють теми дописів. Імена авторів стосуються картин.
+
+Abbildungen zum Teil in Ausschnitten. Die Profilzahlen gehören zum Entwurf.
+Частину картин показано у фрагментах. Показники профілю наведено для прикладу.
+
+01
+Claude Monet · Palazzo da Mula, Venice · 1908
+https://www.nga.gov/artworks/46657
+https://api.nga.gov/iiif/f339a180-c87a-446b-8605-060f7b53f1a3/full/!1600,1600/0/default.jpg
+Auguste Renoir · Regatta at Argenteuil · 1874
+https://www.nga.gov/artworks/52203
+https://api.nga.gov/iiif/bb8d8019-7d4b-4b27-8098-436ff7b1d3f6/full/!1600,1600/0/default.jpg
+Mary Cassatt · The Boating Party · 1893/1894
+https://www.nga.gov/artworks/46569
+https://api.nga.gov/iiif/f8b6727d-6998-4f2a-9708-8694b9c69f54/full/!1600,1600/0/default.jpg
+
+02
+Claude Monet · The Houses of Parliament, Sunset · 1903
+https://www.nga.gov/artworks/46523
+https://api.nga.gov/iiif/9eae6258-ec1c-442f-b353-a89cff510113/full/!1600,1600/0/default.jpg
+
+04
+Pexels · https://www.pexels.com/photo/female-artist-painting-on-canvas-in-studio-36764937/
+Pexels · https://www.pexels.com/photo/a-woman-painting-on-a-canvas-5033989/
+
+06
+Auguste Renoir · Peaches on a Plate · 1902/1905
+https://www.nga.gov/artworks/52223
+https://api.nga.gov/iiif/6f169290-6717-4c01-9767-2f675230718d/full/!1600,1600/0/default.jpg
+
+07
+Winslow Homer · Incoming Tide, Scarboro, Maine · 1883
+https://www.nga.gov/artworks/55583
+https://api.nga.gov/iiif/7f49fcff-0498-4c4b-88ff-9cc29fc0485f/full/!1600,1600/0/default.jpg
+
+08
+Robert Delaunay · Political Drama · 1914
+https://www.nga.gov/artworks/52397
+https://api.nga.gov/iiif/c7872b3a-6d88-4718-bac3-b52fa6278d73/full/!1600,1600/0/default.jpg
+
+09
+Camille Pissarro · Boulevard des Italiens, Morning, Sunlight · 1897
+https://www.nga.gov/artworks/46673
+https://api.nga.gov/iiif/1921981a-82c4-46ee-8cec-185aa18e2538/full/!1600,1600/0/default.jpg
+
+Profil   /   Профіль
+Pexels · https://www.pexels.com/photo/calm-male-artist-painting-on-canvas-using-paintbrushes-3771118/
+Auguste Renoir · Oarsmen at Chatou · 1879
+https://www.nga.gov/artworks/39759
+https://api.nga.gov/iiif/1153f2b7-bfe6-4159-8ca4-211ce86564b1/full/!1600,1600/0/default.jpg
