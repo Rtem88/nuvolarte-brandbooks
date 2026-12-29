@@ -1,0 +1,29 @@
+html{background:#101114;color:#fbfbfc}
+body{padding:0 4vw 52px;min-height:100svh;font-family:Hanken,Arial,sans-serif;position:relative}
+body:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background:var(--line) right top/cover no-repeat}
+body:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.048;background:url(tooth.png)}
+header,main{max-width:1900px;margin:auto;position:relative}
+header,header div,a,.bottom,h1,h2,li button{display:flex;gap:18px;align-items:center}
+header,.bottom{justify-content:space-between}
+header{height:76px;border-bottom:1px solid #ffffff40;font-size:17px;font-weight:600}
+header div{gap:32px}
+svg{width:1.25em;height:1.25em}a{gap:.5em}
+#translate,small,.bottom a,li button[aria-current=true],button:hover,a:hover{color:var(--colour)}
+#translate{padding:10px 0}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,26vw,440px);gap:3vw}
+article{position:static;width:auto;height:auto;overflow:visible}
+article>*{position:static}
+h1,h2{display:flex;height:clamp(95px,13vh,170px);margin:0;line-height:1}
+h1{font-size:clamp(32px,4.4vw,88px);font-weight:550;letter-spacing:-.054em}
+small{font-size:.34em;letter-spacing:.01em}
+video{display:block;width:100%;background:#090909;aspect-ratio:16/9;object-fit:contain;max-height:68vh}
+h2{font-size:24px;letter-spacing:-.03em;font-weight:500}
+ol{list-style:none;padding:0;margin:0;height:min(calc((92vw - clamp(300px,26vw,440px) - 3vw)*.5625),68vh);overflow:auto;scrollbar-width:thin;scrollbar-color:#ffffff42 transparent}
+li{border-top:1px solid #ffffff2b}
+li button{gap:12px;width:100%;padding:16px 10px 16px 0;font-size:clamp(15px,1.1vw,20px);text-align:left;line-height:1.18}
+li [aria-current=true]{font-weight:660}
+li i,time{font-weight:450;font-variant-numeric:tabular-nums;font-size:14px;opacity:.73;font-style:normal}
+time{margin-left:auto}
+.bottom{display:flex;font-size:18px;min-height:64px}
+@media(max-width:925px){main{grid-template-columns:1fr;gap:10px}h2{height:64px}h1{height:90px}ol{height:46svh}header{height:64px;font-size:15px}header div{gap:18px}.bottom{font-size:16px}h1{font-size:7vw}}
+@media(prefers-reduced-motion:no-preference){main{animation:enter .65s cubic-bezier(.22,.61,.26,1)}button,a{transition:color .2s} @keyframes enter{from{opacity:.12;transform:translateY(12px)}}}

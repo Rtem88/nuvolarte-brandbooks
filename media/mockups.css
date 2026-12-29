@@ -1,0 +1,77 @@
+:root[data-edition="01"] { --theme:#1b22a7 }
+:root[data-edition="02"] { --theme:#471619 }
+:root[data-edition="03"] { --theme:#3f3c79 }
+.mock-gallery .hdr .nav [aria-current=page] { background:var(--theme,#0f1b2d) }
+.mock-gallery .nav a span { color:#798391; font-variant-numeric:tabular-nums; font-size:.87em }
+.mock-gallery .nav [aria-current] span { color:#fff; opacity:.82 }
+.mock-gallery main {padding-top:clamp(37px,5vh,85px)}
+.mock-gallery h1 {font-size:clamp(58px,6vw,110px)}
+.mock-gallery .heading { margin-bottom:clamp(26px,2.4vw,46px) }
+.mock-gallery .heading .open-book {color:var(--theme)}
+.collection-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(24px,2.3vw,45px) clamp(15px,1.45vw,24px) }
+.item { margin:0; min-width:0 }
+.item .photo { display:block; width:100%; padding:0; background:#f1f2f4; border-radius:8px; overflow:hidden; cursor:zoom-in }
+.item img {display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover}
+.item figcaption { display:flex; flex-wrap:wrap; gap:0 10px; justify-content:space-between; align-items:center; padding-top:6px; font-size:clamp(16px,1.4vw,24px); line-height:1.1; letter-spacing:-.032em; font-weight:580 }
+.item figcaption a { display:flex; align-items:center; gap:4px; min-height:38px; color:var(--text-secondary); font-size:clamp(13px,1vw,17px); letter-spacing:-.015em; font-weight:500 }
+.item figcaption a:hover {color:var(--theme)}
+.viewer {
+  color:white; background:transparent; border:0; width:100%; max-width:100%;
+  height:100%; height:100dvh; max-height:100dvh; padding:0 max(16px,3vw);
+  touch-action:manipulation;
+}
+.viewer::backdrop { background:#07080aeF }
+.viewer[open] { display:grid; grid-template-rows:auto 1fr auto }
+body:has(.viewer[open]) { overflow:hidden }
+.viewer .stage { position:relative; overflow:hidden; min-height:0 }
+.viewer img { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); max-width:100%; max-height:100%; object-fit:contain; touch-action:pan-y pinch-zoom }
+.viewer-bar,.viewer .count,.viewer .step,.viewer :is(a,button) { display:flex; align-items:center }
+.viewer-bar { gap:20px; height:clamp(60px,8vh,86px); font-size:17px }
+.viewer .count { margin-right:auto; gap:20px }
+.viewer strong { font-weight:550; letter-spacing:-.014em }
+.viewer #counter { color:#c5c5ca; font-size:.9em; white-space:nowrap; font-variant-numeric:tabular-nums }
+.viewer .step { margin-right:auto; gap:8px }
+.viewer :is(a,button) { padding:0; gap:6px; height:44px; border-radius:4px }
+.viewer button {width:44px; justify-content:center; font-size:22px; border-radius:50%}
+.viewer button:hover { color:#fff; background:#ffffff18 }
+.viewer a:hover { text-decoration:underline }
+@media(min-width:801px) and (max-width:1110px) {
+  .mock-gallery .hdr__in { grid-template-columns:auto 1fr auto; justify-items:center; gap:7px; padding-inline:12px }
+  .mock-gallery .hdr :is(button,.nav a) {padding-inline:10px;font-size:13px}
+  .mock-gallery .hdr .project-name {padding-inline:11px}
+  .mock-gallery .hdr .nav a span {display:none}
+}
+@media(max-width:1000px) { .collection-grid {grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media(max-width:800px) {
+  .mock-gallery main {padding:26px max(16px,4.2vw) 48px}
+  .mock-gallery h1 {font-size:clamp(37px,10.5vw,62px)}
+  .mock-gallery .heading {gap:8px}
+  .mock-gallery .heading .open-book {min-height:34px;gap:3px}
+}
+@media(max-width:630px) {
+  .collection-grid {grid-template-columns:1fr; gap:19px}
+  .item figcaption { font-size:18px; padding-top:4px }
+  .item figcaption a { font-size:14px; min-height:40px }
+  .mock-gallery .hdr .nav a span {display:none}
+  .mock-gallery .hdr .nav a { padding-inline:clamp(6px,2vw,14px);font-size:clamp(11px,3.3vw,14px) }
+  .viewer-bar {gap:16px; font-size:15px; height:64px}
+  .viewer .count,.viewer .step {gap:8px}
+}
+@media(max-width:365px) {
+  .mock-gallery .heading .open-book {font-size:12px}
+  .mock-gallery .project-name {font-size:14px;padding-inline:9px}
+  .viewer-bar {gap:9px;font-size:14px}
+  .item figcaption {font-size:16px}
+  .item figcaption a {font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .collection-grid {animation:fade .35s ease-out both}
+  .item img { transition:transform .55s var(--fade) }
+  .item figcaption svg {transition:translate .3s var(--fade)}
+  .viewer[open],.viewer::backdrop { animation:fade .18s ease-in-out both }
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) {
+  .item .photo:hover img { transform:scale(1.026) }
+  .item figcaption a:hover svg { translate:2px -2px }
+}
+.mock-gallery :is(.heading,figcaption) a {padding-right:.34em}

@@ -1,0 +1,59 @@
+.book{font-family:Hanken,Arial,sans-serif}
+.book nav{padding:0 clamp(14px,2vw,34px);font-size:clamp(14px,1.14vw,17px);gap:clamp(12px,1.55vw,30px)}
+.book nav #translate{width:auto;font-size:inherit;font-weight:650;color:var(--accent);padding:0 6px}
+.book nav #translate:hover{color:white}
+.book .collection h2{white-space:normal;font-size:46px;text-wrap:balance}
+.book .collection .info{min-height:248px}
+.book .collection .cue{margin-top:50px}
+.book article>.txt[style*="text-align:center"] .line{margin:auto}
+.book video::cue{font:500 27px/1.3 Hanken,Arial,sans-serif;background:#101014db;color:white}
+.book .txt .line:empty{height:1em}
+.book .collection .desc{min-height:40px}
+@media(max-width:1000px){.book nav>span:first-of-type{display:none}}
+@media(max-width:730px){
+.book nav{padding:0 10px;gap:6px;font-size:13px}
+.book nav>div{gap:0}.book #position{min-width:45px}.book nav button{width:28px}
+.book nav a:first-of-type span,.book .profileLink span{display:none}
+.book nav a:first-of-type,.book .profileLink{font-size:16px;padding:3px}
+.book #translate{padding:0}.book #listen{transform:scale(1.68)}
+}
+@media(max-width:445px){
+.book nav{padding:0 8px;gap:3px;font-size:12px}
+.book nav>div #position{display:none}
+.book nav #translate{padding:0}
+.book nav a:first-of-type,.book .profileLink{padding:1px}
+}
+@media(max-width:350px){.book nav .profileLink{display:none}}
+@media print{.book nav,.book footer,.book #listen{display:none!important}.book section{break-inside:avoid}}
+@media screen and (max-width:730px){.book video::cue{font-size:38px}}
+@media screen and (max-width:445px){.book video::cue{font-size:44px}}
+
+/* The mask never changes size. The full column travels inside it. */
+.book .flush{overflow:hidden}
+.book .flush .front>div:first-child::before,
+.book article::before{
+ content:"";position:absolute;inset:0;
+ background:url(tooth.png) repeat;opacity:.047;pointer-events:none
+}
+.book .flush .front>div:first-child::before{opacity:.033}
+.book .flush .front>div:first-child{isolation:isolate}
+.book .flush .front>div:first-child::after{
+ content:"";position:absolute;inset:0;
+ background:var(--trace) right 12% top 20% / auto 102% no-repeat;opacity:.065;pointer-events:none
+}
+.book [data-scene="6"] .flush .front>div:first-child::after{inset:0 0 38%;opacity:.048}
+.book .backdrop{pointer-events:none}
+.book .backdrop svg{overflow:hidden}
+.book article .vector{overflow:hidden}
+.book nav #part{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:24vw}
+.book .tour{font-weight:650}
+.book [data-yt]{cursor:pointer}
+@media screen and (prefers-reduced-motion:no-preference){
+ .book .waiting article>*{visibility:hidden}
+}
+@media(max-width:1180px){.book #part{display:none}}
+@media(max-width:540px){.book nav .speaking{display:none}}
+@media(max-width:372px){.book nav .goMock{display:none}}
+.book[data-id="01"]{--trace:url(trace1.svg)}
+.book[data-id="02"]{--trace:url(trace2.svg)}
+.book[data-id="03"]{--trace:url(trace3.svg)}

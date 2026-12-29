@@ -1,0 +1,169 @@
+:root{
+  --out:cubic-bezier(.22,.66,.26,1);
+  --sweep:cubic-bezier(.22,.61,.26,1);
+  --turn:cubic-bezier(.32,.72,0,1);
+  --reveal:760ms;
+}
+[data-id="01"]{--accent:#67baf4;--ink:#1b22a7}
+[data-id="02"]{--accent:#92e3e5;--ink:#471619}
+[data-id="03"]{--accent:#aab6ff;--ink:#3f3c79}
+:focus-visible{outline:3px solid #5a6acf;outline-offset:3px}
+.index{min-height:100svh;background:#fff;color:#101015;padding:2.2vw 3.2vw 5vw}
+.index header,.index .links,.index h2{display:flex;align-items:center;gap:1em}
+.index header{justify-content:space-between;border-bottom:1px solid;padding-bottom:1em;font-size:clamp(13px,1.2vw,20px)}
+.index h1{font-size:clamp(54px,13vw,240px);font-weight:750;letter-spacing:-.055em;line-height:1;margin:3.3vw 0 3.8vw -.055em}
+.index .editions{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5vw}
+.index .cover{display:block}
+.index figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--ink)}
+.index figure>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.index figure video{opacity:0}
+.index h2{font-size:clamp(20px,2.1vw,45px);font-weight:650;letter-spacing:-.045em;gap:.55em;margin:.55em 0}
+.index h2 span{font-size:.55em;letter-spacing:.015em;align-self:flex-start;padding-top:.29em;font-weight:500}
+.index h2 i{font-style:normal;margin-left:auto}
+.index .links{border-top:1px solid #b8b8be;padding-top:12px;font-size:clamp(14px,1.1vw,18px);gap:1.4em}
+.index .links a:last-child{margin-left:auto}
+.index a:hover{color:var(--ink)}
+@media(max-width:800px){.index{padding:22px 5vw 60px}.index h1{font-size:18vw;margin:9vw 0}.index .editions{grid-template-columns:1fr;gap:46px}.index h2{font-size:26px}}
+.book nav{font-variant-numeric:tabular-nums;z-index:20}
+.book nav>div{gap:8px;flex:none}
+.book nav button{width:40px;height:42px;font-size:20px}
+.book #position{min-width:64px;text-align:center}
+.book nav :is(a,button):hover{color:var(--accent)}
+.progress{position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left}
+.book section{isolation:isolate}
+.book article{background-clip:padding-box}
+.book footer{position:relative;background:#111;z-index:2}
+.book footer a{padding-bottom:4px}
+.piece>*,.front>*{position:absolute;display:block;object-fit:cover}
+.piece .front{inset:0}
+.shot{overflow:hidden;display:block}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.book .piece:focus-visible{outline-offset:-4px}
+.book .piece:focus-within{z-index:2}
+.book .piece .txt,.book .piece .vector{pointer-events:none}
+.book .txt{font-kerning:normal}
+.book article>.txt .line{display:block;width:max-content}
+.book .txt .line{position:relative}
+.book .collection{position:absolute;inset:0;overflow:hidden;display:grid;grid-template-columns:57.7% 1fr}
+.collection .art{position:relative;overflow:hidden}
+.collection .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.collection img.chosen{opacity:1}
+.collection .caption{position:relative;margin:0;align-self:center;padding:0 11%;transform-origin:50% 50%}
+.collection .symbol{width:104px;height:104px;display:flex;align-items:flex-start}
+.collection .symbol svg{width:100%;height:auto}
+.collection .cue{margin:70px 0 14px;font-size:18px;letter-spacing:.08em}
+.collection h2{font-weight:650;font-size:53px;letter-spacing:-.047em;margin:0 0 22px;line-height:1.02;white-space:nowrap}
+[data-id="02"] .collection h2,[data-id="03"] .collection h2{font-family:Lora,serif;font-size:49px}
+.collection .by{font-size:28px;color:var(--ink);font-weight:550;margin:0 0 28px}
+.collection .desc{font-size:22px;line-height:1.28;white-space:pre-line;min-height:64px}
+.collection .choices{display:flex;gap:12px;margin-top:40px;padding:18px 0 0;border-top:2px solid}
+.collection button{height:86px;width:115px;overflow:hidden;padding:0;opacity:.53}
+.collection button[aria-pressed=true]{opacity:1;outline:3px solid var(--ink);outline-offset:3px}
+.collection button img{width:100%;height:100%;object-fit:cover}
+.collection .next-art{margin-left:auto;color:inherit;font-size:52px;opacity:1;width:70px}
+.book [data-scene=wall] article>.original{display:none}
+@media(max-width:910px){.book #part{display:none}}
+@media(max-width:425px){.book nav>span:first-of-type{display:none}}
+@media screen and (prefers-reduced-motion:no-preference){
+  .index header,.ig>header{animation:header-in .58s var(--out) both}
+  .index h1,.ig h1{animation:title-in var(--reveal) var(--sweep) both}
+  .index .cover figure img,.collection button img,.piece .front,.ig aside img,.index h2 i{transition:transform .58s var(--out)}
+  .index .cover video{transition:opacity 460ms ease}
+  .index .cover.preview video{opacity:1}
+  .index .links a,.book nav a,.book footer a,.ig header a{background:linear-gradient(currentColor,currentColor) no-repeat left bottom / 0 1px;transition:color 150ms ease,background-size 250ms var(--out)}
+  .book nav button{transition:transform 150ms var(--out),color 150ms ease}
+  .book nav button:active,.book #listen:active{opacity:.7}
+  .ig aside a{overflow:hidden}
+  .ig dialog[open]{animation:popup 250ms var(--out)}
+  .ig dialog::backdrop{animation:fade 200ms var(--out)}
+  .collection .art img{transition:opacity .58s var(--sweep),transform var(--reveal) var(--sweep);transform:scale(1.09)}
+  .collection .art img.chosen{transform:scale(1)}
+  .collection button{transition:opacity 180ms ease}
+  @keyframes header-in{from{opacity:0;transform:translateY(-14px)}}
+  @keyframes title-in{from{opacity:.15;transform:translateY(22px)}to{opacity:1;transform:none}}
+  @keyframes popup{from{opacity:0;transform:translateY(10px) scale(.97)}}
+  @keyframes fade{from{opacity:0}}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .index .cover:hover h2 i{transform:translate(2px,-3px)}
+  .index .cover:hover figure img,.ig aside a:hover img,.collection button:hover img{transform:scale(1.055)}
+  .index .links a:hover,.book nav a:hover,.ig header a:hover{background-size:100% 1px}
+  .book footer a:hover{color:var(--accent);transform:translateY(-2px)}
+  .collection button:hover{opacity:1}
+}
+@media print{
+ .book section article{opacity:1!important}
+ .book section article>.original{display:block!important}
+ .book section article>.collection{display:none}
+}
+
+.book [data-scene=hero] .shot img{position:absolute;inset:0;opacity:0}
+.book [data-scene=hero] .shot img.selected{opacity:1}
+.previews{bottom:48px;right:50px;display:flex;gap:10px;transform-origin:bottom right}
+.previews button{width:118px;height:82px;background:#fff5;padding:5px;overflow:hidden;border-radius:4px}
+.previews button[aria-pressed=true]{background:#fff}
+.previews button img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.previews{transform:scale(1.25);bottom:32px;right:32px}}
+@media (max-width:490px){.previews{transform:scale(1.6)}}
+@media screen and (prefers-reduced-motion:no-preference){
+  .book [data-scene=hero] .shot img{transition:opacity .58s var(--sweep),scale .76s var(--sweep);scale:1.06}
+  .book [data-scene=hero] .shot img.selected{scale:1}
+  .previews button{transition:background-color 200ms ease,translate 200ms var(--out)}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .previews button:hover{translate:0 -5px}
+}
+@media print{
+ .book .previews,.book [data-scene=hero] .shot img:not(:first-child){display:none}
+ .book [data-scene=hero] .shot img:first-child{opacity:1}
+ .book .shot img{transform:none!important}
+}
+svg.linear{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.26em;flex:none}
+.index .links{gap:clamp(8px,1.05vw,24px);white-space:nowrap}
+.index .links svg{width:1.1em;height:1.1em;vertical-align:-.18em}
+.book nav>*{white-space:nowrap}
+.book nav a,.book nav button,.book #listen,.book .next-art{display:flex;align-items:center;justify-content:center;gap:.36em}
+.book nav a:first-of-type svg{width:1.46em;height:1.46em}
+.book nav #part{flex:1;min-width:0;text-align:center;text-overflow:ellipsis;overflow:hidden}
+.book nav,.book nav button{line-height:1.15}
+.book #listen svg:nth-child(2),.book #listen.audible svg:first-child{display:none}
+.book #listen.audible svg:nth-child(2){display:block}
+.book section{overflow:hidden;isolation:isolate;contain:layout paint}
+.book section article{backface-visibility:hidden}
+.book article .social-card{overflow:hidden}
+.book article .social-card img{object-fit:cover}
+.book [data-scene="socialWall"] .shot img{object-position:top}
+.book[data-id="03"] :is([data-scene="12"],[data-scene^=social]) .social-card{box-shadow:0 8px 18px #1b1b3a22}
+.book .next-art svg{width:56px;height:56px}
+.ig aside img{aspect-ratio:3/4}
+.ig[data-id="01"] aside{gap:12px}
+.ig[data-id="01"] aside a{border-radius:9% / 7%}
+.ig[data-id="02"] aside{gap:6px;padding:6px;background:#2F4364}
+.ig[data-id="03"] aside{gap:14px}
+.ig[data-id="03"] aside a{box-shadow:0 6px 12px #1b1b3a20}
+.ig main h1{color:var(--ink)}
+.ig dialog footer button,.ig dialog header button{font-size:22px}
+.ig dialog article{gap:8px}
+.ig dialog header strong{display:inline-block}
+.ig dialog p{overflow:auto}
+.ig aside a{overflow:hidden}
+@media screen and (prefers-reduced-motion:no-preference){
+ .book .social-card img{transition:transform .7s var(--sweep)}
+ .book .next-art svg,.book nav button svg{transition:transform .35s var(--out)}
+ .book .art img,.book [data-scene=hero] .shot img{transition:opacity .66s ease,scale 1.08s var(--sweep)}
+ .book .art img{transform:none;scale:1.04}
+ .book .art img.chosen{scale:1}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .book .social-card:hover img{transform:scale(1.018)}
+ .book .next-art:hover svg,.book #nextScene:hover svg{transform:translateX(3px)}
+ .book #prevScene:hover svg{transform:translateX(-3px)}
+}
+@media (min-width:801px) and (max-width:980px){.index .links{font-size:12px}}
+@media (max-width:600px){
+ .book nav{padding:0 10px;gap:5px;font-size:13px}
+ .book nav>div{gap:0}.book #position{min-width:48px}.book nav button{width:32px}
+ .book .profileLink span{display:none}.book .profileLink{font-size:17px;padding:4px}
+ .ig[data-id] aside{gap:5px}
+}
+@media print{.book #listen{display:none!important}.book section{contain:none}}
